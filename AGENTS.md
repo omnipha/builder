@@ -13,6 +13,7 @@ Python CLI tool (fork of pmbootstrap). Entry point: pmbootstrap.py / pmb/.
 3. `--non-interactive` full CI mode (no prompts, fail-fast)
 
 ## Conventions
+- The target mobile interface sources are omnipha/deck, omnipha/keel and omnipha/rudder. Do not add or claim package integration until an issue implements it.
 - Keep diff to upstream minimal; upstreamable changes go upstream first when sensible.
 - Run `pytest pmb/test` before committing (needs pmaports checkout).
 - One feature per PR. Sign commits.
