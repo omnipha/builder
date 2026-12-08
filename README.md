@@ -21,8 +21,16 @@ Omnipha's own mobile interface source projects are:
 
 These are the sources for future mobile interface work. Existing device records that mention Phosh, Phoc or Stevia describe software that was actually tested or installed; they are not renamed by these repositories. Binary, package and session names in deck, keel and rudder are still the upstream names until a coordinated rename exists.
 
+## Debian direction
+
+Omnipha's target base is **Debian**. This repository is still the pmbootstrap fork, so its current path is the **old transitional Alpine/postmarketOS path** (pmbootstrap, APKBUILD, Alpine packages via `apk`). It is kept for existing device records and measurements, not as the final design.
+
+- **pmbootstrap does not build Debian images.** It builds Alpine/postmarketOS root filesystems only. The profile, SSH-key and non-interactive extensions above do not change that.
+- A Debian build path for the builder is **not designed or implemented yet**. No tool, command or CI job for it exists here. Choosing it (new Debian-based builder, or a separate tool next to this fork) is an open decision.
+- Nothing in this repository has built, packaged or booted a Debian image on a device.
+
 ## Status
-Imported at pmbootstrap 3.12.1. Omnipha extensions: planned (see issues).
+Imported at pmbootstrap 3.12.1. Omnipha extensions: planned (see issues). Debian build path: open, not started.
 
 ## License
 GPL-3.0-only (inherited from pmbootstrap).
