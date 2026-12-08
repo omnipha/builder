@@ -26,11 +26,11 @@ These are the sources for future mobile interface work. Existing device records 
 Omnipha's target base is **Debian**. This repository is still the pmbootstrap fork, so its current path is the **old transitional Alpine/postmarketOS path** (pmbootstrap, APKBUILD, Alpine packages via `apk`). It is kept for existing device records and measurements, not as the final design.
 
 - **pmbootstrap does not build Debian images.** It builds Alpine/postmarketOS root filesystems only. The profile, SSH-key and non-interactive extensions above do not change that.
-- A Debian build path for the builder is **not designed or implemented yet**. No tool, command or CI job for it exists here. Choosing it (new Debian-based builder, or a separate tool next to this fork) is an open decision.
+- A first Debian path now exists beside pmbootstrap: `python3 -m debian_rootfs` builds a **rootfs-only** Debian 13 (`trixie`) archive with `mmdebstrap`. It is not a bootable phone image, has no device test, and does not replace the transitional path. See [docs/debian-rootfs.md](docs/debian-rootfs.md).
 - Nothing in this repository has built, packaged or booted a Debian image on a device.
 
 ## Status
-Imported at pmbootstrap 3.12.1. Omnipha extensions: planned (see issues). Debian build path: open, not started.
+Imported at pmbootstrap 3.12.1. Omnipha extensions: planned (see issues). Debian rootfs-only path: initial implementation, no phone image or device test.
 
 ## License
 GPL-3.0-only (inherited from pmbootstrap).

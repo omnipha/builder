@@ -4,7 +4,7 @@ Python CLI tool (fork of pmbootstrap). Entry point: pmbootstrap.py / pmb/.
 
 ## Debian direction
 - Target base is Debian. The pmbootstrap fork (pmb/, APKBUILD, Alpine/postmarketOS packages) is the old transitional path.
-- pmbootstrap cannot build Debian. Do not claim a Debian build, package or image from this tool. A Debian build path is an open decision; open an issue before implementing.
+- pmbootstrap cannot build Debian. The separate `debian_rootfs` package builds only a root filesystem archive; never describe its output as a bootable image, package integration, or device test.
 - Do not rewrite historical results that were produced with the Alpine/postmarketOS path.
 
 ## Layout
