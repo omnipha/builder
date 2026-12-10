@@ -26,10 +26,11 @@ python3 -m debian_rootfs \
   --arch arm64 \
   --package ca-certificates \
   --package systemd-sysv \
+  --package systemd-timesyncd \
   --output /path/to/dedicated-output-directory
 ```
 
-Defaults are Debian `trixie`, `arm64`, the `minbase` variant, the `main` component, packages `ca-certificates` and `systemd-sysv`, and mirror `http://deb.debian.org/debian`. Repeat `--package` or `--component` to change the selected sets. Supported suites are `trixie`, `bookworm`, and `sid`; supported architectures are `amd64`, `arm64`, `armhf`, `i386`, and `riscv64`.
+Defaults are Debian `trixie`, `arm64`, the `minbase` variant, the `main` component, packages `ca-certificates`, `systemd-sysv`, and `systemd-timesyncd`, and mirror `http://deb.debian.org/debian`. Repeat `--package` or `--component` to change the selected sets. Supported suites are `trixie`, `bookworm`, and `sid`; supported architectures are `amd64`, `arm64`, `armhf`, `i386`, and `riscv64`.
 
 ## Safe reruns
 

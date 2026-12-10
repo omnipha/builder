@@ -26,7 +26,7 @@ DEFAULT_ARCH = "arm64"
 DEFAULT_MIRROR = "http://deb.debian.org/debian"
 DEFAULT_VARIANT = "minbase"
 DEFAULT_COMPONENTS = ("main",)
-DEFAULT_PACKAGES = ("ca-certificates", "systemd-sysv")
+DEFAULT_PACKAGES = ("ca-certificates", "systemd-sysv", "systemd-timesyncd")
 ALLOWED_SUITES = frozenset({"trixie", "sid", "bookworm"})
 ALLOWED_ARCHES = frozenset({"amd64", "arm64", "armhf", "i386", "riscv64"})
 ALLOWED_VARIANTS = frozenset({"apt", "custom", "essential", "minbase", "buildd", "important", "standard"})
@@ -103,7 +103,7 @@ def parse_args(argv: Sequence[str] | None = None) -> RootfsRequest:
         action="append",
         dest="packages",
         default=[],
-        help="Package to include; repeat for each package (default: ca-certificates systemd-sysv)",
+        help="Package to include; repeat for each package (default: ca-certificates systemd-sysv systemd-timesyncd)",
     )
     parser.add_argument("--output", required=True, help="Output directory for the rootfs archive")
     parser.add_argument(

@@ -24,7 +24,7 @@ def test_defaults_generate_rootless_arm64_command(tmp_path: Path) -> None:
         "--variant=minbase",
         "--architectures=arm64",
         "--components=main",
-        "--include=ca-certificates,systemd-sysv",
+        "--include=ca-certificates,systemd-sysv,systemd-timesyncd",
         "trixie",
         str(tmp_path / "archive.tar.xz"),
         "http://deb.debian.org/debian",
